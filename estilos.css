@@ -538,3 +538,36 @@ textarea[aria-invalid="true"]:focus-visible {
     color: #1F2937;
     font-weight: 600;
 }
+
+/* E8 - Validacao do formulario */
+
+.erro-formulario {
+    display: block;
+    color: #991B1B;
+    font-weight: 600;
+    margin-top: 5px;
+    margin-bottom: 12px;
+}
+
+input[aria-invalid="true"],
+select[aria-invalid="true"],
+textarea[aria-invalid="true"] {
+    border: 2px solid #B91C1C;
+    background-color: #FFF5F5;
+}
+
+input[aria-invalid="true"]:focus-visible,
+select[aria-invalid="true"]:focus-visible,
+textarea[aria-invalid="true"]:focus-visible {
+    outline: 3px solid #991B1B;
+    outline-offset: 3px;
+}
+
+#resultado-formulario:not(:empty) {
+    padding: 1rem;
+    margin-top: 1rem;
+    background-color: #F1F5F4;
+    border-left: 4px solid #176B5B;
+    color: #1F2937;
+    font-weight: 600;
+}
