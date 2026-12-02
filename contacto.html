@@ -15,7 +15,7 @@
 </head>
 <body>
     <header>
-        <p><a href="index.html"><img src="images/logo.png" width="120" height="120" alt="NortePet — página inicial"></a></p>
+        <img src="images/logo.png" width="120" height="120" alt="NortePet — página inicial"></a></p>
         <nav aria-label="Navegação principal">
             <ul>
                 <li><a href="index.html">Início</a></li>
@@ -45,4 +45,50 @@
                     <input type="tel" id="telefone" name="telefone" autocomplete="tel" pattern="[0-9]{9}" title="Introduza 9 algarismos, sem espaços.">
                 </p>
                 <p>
-                    <label for="servico">Serviço
+                    <label for="servico">Serviço pretendido (obrigatório)</label><br>
+                    <select id="servico" name="servico" required>
+                        <option value="">Selecione uma opção</option>
+                        <option value="visita">Visita ao domicílio</option>
+                        <option value="passeio">Passeio acompanhado</option>
+                        <option value="prolongada">Visita prolongada</option>
+                        <option value="outro">Outro / ainda não sei</option>
+                    </select>
+                </p>
+                <p>
+                    <label for="data">Data pretendida (opcional)</label><br>
+                    <input type="date" id="data" name="data">
+                </p>
+                <fieldset>
+                    <legend>Como prefere ser contactado?</legend>
+                    <input type="radio" id="contacto-email" name="preferencia" value="email" checked>
+                    <label for="contacto-email">Email</label>
+                    <input type="radio" id="contacto-telefone" name="preferencia" value="telefone">
+                    <label for="contacto-telefone">Telefone</label>
+                </fieldset>
+                <p>
+                    <label for="mensagem">Mensagem (obrigatória)</label><br>
+                    <textarea id="mensagem" name="mensagem" rows="5" required minlength="10" maxlength="1000"></textarea>
+                </p>
+                <p>
+                    <input type="checkbox" id="consentimento" name="consentimento" value="sim" required>
+                    <label for="consentimento">Confirmo que compreendi que este formulário é apenas uma demonstração académica (obrigatório).</label>
+                </p>
+                <button type="submit">Validar formulário</button>
+                <button type="reset">Limpar formulário</button>
+            </form>
+        </section>
+        <section>
+            <h2>Informações de exemplo</h2>
+            <p>Projeto fictício com zona de referência em Vila Nova de Gaia. O endereço nortepet@contacto.com não existe.</p>
+            <figure>
+                <img src="images/contacto.svg" alt="Ilustração de um envelope com um símbolo de mensagem.">
+                <figcaption>Informações de contacto.</figcaption>
+            </figure>
+        </section>
+    </main>
+    <footer>
+        <p>Projeto académico fictício — NortePet</p>
+        <p><a href="sitemap.md">Consultar o mapa do sítio</a></p>
+    </footer>
+</body>
+</html>
