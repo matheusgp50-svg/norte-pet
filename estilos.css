@@ -498,3 +498,43 @@ input, select, textarea {
     aspect-ratio: 16 / 9;
     object-fit: cover;
 }
+
+/* =====================================
+   E8 - Validacao acessivel do formulario
+   ===================================== /
+
+/ Mensagens de erro /
+.erro-formulario {
+    display: block;
+    color: #991B1B;
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin-top: 0.25rem;
+    margin-bottom: 0.75rem;
+}
+
+/ Campos com erros /
+input[aria-invalid="true"],
+select[aria-invalid="true"],
+textarea[aria-invalid="true"] {
+    border: 2px solid #B91C1C;
+    background-color: #FFF5F5;
+}
+
+/ Foco visivel nos campos invalidos /
+input[aria-invalid="true"]:focus-visible,
+select[aria-invalid="true"]:focus-visible,
+textarea[aria-invalid="true"]:focus-visible {
+    outline: 3px solid #991B1B;
+    outline-offset: 3px;
+}
+
+/ Resultado da validacao */
+#resultado-formulario:not(:empty) {
+    padding: 1rem;
+    margin-top: 1rem;
+    background-color: #F1F5F4;
+    border-left: 4px solid #176B5B;
+    color: #1F2937;
+    font-weight: 600;
+}
