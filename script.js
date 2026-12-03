@@ -153,3 +153,80 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
 });
+
+/* =====================================
+   E8 - Filtros interativos dos servicos
+   ===================================== */
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    const botoes = document.querySelectorAll(
+        "[data-filtro]"
+    );
+
+    const servicos = document.querySelectorAll(
+        "[data-categoria]"
+    );
+
+    const resultado = document.getElementById(
+        "resultado-filtro"
+    );
+
+    // Executar apenas na pagina Servicos
+    if (!botoes.length || !servicos.length || !resultado) {
+        return;
+    }
+
+    function filtrarServicos(categoria) {
+
+        let total = 0;
+
+        servicos.forEach(servico => {
+
+            const mostrar = categoria === "todos" ||
+                servico.dataset.categoria === categoria;
+
+            servico.hidden = !mostrar;
+
+            if (mostrar) {
+                total++;
+            }
+        });
+
+        // Atualizar o estado dos botoes
+        botoes.forEach(botao => {
+
+            const ativo =
+                botao.dataset.filtro === categoria;
+
+            botao.setAttribute(
+                "aria-pressed",
+                String(ativo)
+            );
+
+            botao.classList.toggle(
+                "btn-success", ativo
+            );
+
+            botao.classList.toggle(
+                "btn-outline-success", !ativo
+            );
+        });
+
+        // Mensagem acessivel de resultados
+        resultado.textContent =
+            "A mostrar " + total +
+            (total === 1 ? " serviço." : " serviços.");
+    }
+
+    // Associar eventos aos botoes
+    botoes.forEach(botao => {
+        botao.addEventListener("click", () => {
+            filtrarServicos(botao.dataset.filtro);
+        });
+    });
+
+    // Mostrar todos inicialmente
+    filtrarServicos("todos");
+
+});
