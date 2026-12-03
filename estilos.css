@@ -571,3 +571,89 @@ textarea[aria-invalid="true"]:focus-visible {
     color: #1F2937;
     font-weight: 600;
 }
+
+/* =====================================
+   E8 - Modo de alto contraste
+   ===================================== */
+
+/* Fundo principal */
+body.alto-contraste {
+    background-color: #000000 !important;
+    color: #FFFFFF !important;
+}
+
+/* Estrutura e componentes Bootstrap */
+body.alto-contraste header,
+body.alto-contraste nav,
+body.alto-contraste main,
+body.alto-contraste section,
+body.alto-contraste article,
+body.alto-contraste footer,
+body.alto-contraste form,
+body.alto-contraste fieldset,
+body.alto-contraste .card,
+body.alto-contraste .card-body,
+body.alto-contraste .list-group-item,
+body.alto-contraste .alert,
+body.alto-contraste table,
+body.alto-contraste th,
+body.alto-contraste td {
+    background-color: #000000 !important;
+    color: #FFFFFF !important;
+    border-color: #FFFFFF !important;
+}
+
+/* Titulos e textos */
+body.alto-contraste h1,
+body.alto-contraste h2,
+body.alto-contraste h3,
+body.alto-contraste h4,
+body.alto-contraste h5,
+body.alto-contraste h6,
+body.alto-contraste p,
+body.alto-contraste label,
+body.alto-contraste legend,
+body.alto-contraste .card-title,
+body.alto-contraste .card-text {
+    color: #FFFFFF !important;
+}
+
+/* Ligacoes amarelas */
+body.alto-contraste a:not(.btn) {
+    color: #FFFF00 !important;
+    text-decoration: underline;
+}
+
+/* Botoes */
+body.alto-contraste button,
+body.alto-contraste .btn,
+body.alto-contraste input[type="submit"],
+body.alto-contraste input[type="reset"] {
+    background-color: #000000 !important;
+    color: #FFFF00 !important;
+    border: 2px solid #FFFF00 !important;
+}
+
+/* Campos dos formularios */
+body.alto-contraste input:not([type="checkbox"]):not([type="radio"]),
+body.alto-contraste select,
+body.alto-contraste textarea {
+    background-color: #FFFFFF !important;
+    color: #000000 !important;
+    border: 2px solid #FFFF00 !important;
+}
+
+body.alto-contraste input[type="checkbox"],
+body.alto-contraste input[type="radio"] {
+    accent-color: #FFFF00;
+}
+
+/* Foco visivel */
+body.alto-contraste a:focus-visible,
+body.alto-contraste button:focus-visible,
+body.alto-contraste input:focus-visible,
+body.alto-contraste select:focus-visible,
+body.alto-contraste textarea:focus-visible {
+    outline: 3px solid #FFFF00 !important;
+    outline-offset: 3px;
+}
