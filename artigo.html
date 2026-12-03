@@ -88,65 +88,24 @@
             <section id="introducao">
                 <h2>Introdução</h2>
                 <p>
-                    Atualmente, a Internet desempenha um papel
-                    importante no acesso à informação e aos
-                    serviços. No entanto, nem todas as pessoas
-                    conseguem utilizar os sítios Web da mesma
-                    forma. Utilizadores com limitações visuais,
-                    motoras ou cognitivas podem encontrar
-                    dificuldades quando as páginas não são
-                    desenvolvidas segundo princípios de
-                    acessibilidade.
+                    A acessibilidade Web procura garantir que todas
+                    as pessoas conseguem utilizar conteúdos e serviços digitais. 
+                    As imagens informativas devem dispor de um texto alternativo 
+                    que transmita o seu significado a quem utiliza tecnologias de apoio, 
+                    como os leitores de ecrã.
                 </p>
                 
                 <p>
-                    Uma das dificuldades está relacionada com
-                    as imagens. Quando uma imagem transmite
-                    informação importante, deve existir uma
-                    alternativa textual adequada. O texto
-                    alternativo permite que tecnologias de
-                    apoio, como os leitores de ecrã, transmitam
-                    essa informação a utilizadores que não
-                    conseguem visualizar a imagem.
+                    As Web Content Accessibility Guidelines (WCAG) 2.2, desenvolvidas pelo W3C, 
+                    abordam este requisito no critério 1.1.1. As ferramentas de inteligência artificial 
+                    generativa conseguem interpretar imagens e propor descrições, mas também podem omitir
+                    informação essencial, acrescentar detalhes desnecessários ou cometer erros.
                 </p>
                 
                 <p>
-                    As Web Content Accessibility Guidelines
-                    (WCAG) 2.2, desenvolvidas pelo W3C,
-                    estabelecem recomendações para tornar
-                    os conteúdos Web mais acessíveis.
-                    O critério 1.1.1 aborda especificamente
-                    a necessidade de alternativas textuais
-                    para conteúdos não textuais.
-                </p>
-                
-                <p>
-                    Com o desenvolvimento da inteligência
-                    artificial, surgiram ferramentas capazes
-                    de analisar imagens e produzir descrições
-                    automaticamente. Estas ferramentas podem
-                    facilitar o trabalho dos programadores,
-                    mas também podem gerar descrições
-                    incorretas, demasiado extensas ou
-                    desadequadas ao contexto.
-                </p>
-                
-                <p>
-                    Neste contexto, o presente artigo procura
-                    responder à seguinte questão: em que medida
-                    as ferramentas de IA generativa conseguem
-                    apoiar a criação de texto alternativo para
-                    as imagens de um sítio Web, e que limitações
-                    apresentam quando comparadas com o texto
-                    redigido por pessoas?
-                </p>
-                
-                <p>
-                    Para responder a esta questão, serão
-                    analisados os contributos da IA, os seus
-                    riscos e uma experiência prática com
-                    imagens do projeto NortePet, terminando
-                    com uma reflexão crítica sobre os resultados.
+                    Este artigo analisa os contributos e as limitações da IA na acessibilidade Web. 
+                    Compara textos alternativos escritos pelo grupo com descrições geradas por IA 
+                    para cinco imagens do projeto NortePet, considerando a fidelidade visual, a concisão e a adequação ao contexto.
                 </p>
             </section>
 
@@ -571,76 +530,14 @@
 
                 <h3>Observações</h3>
                     <p>
-                        A comparação das cinco imagens revelou
-                        diferenças importantes entre os textos
-                        escritos pelo grupo e os gerados por IA.
-                        Em geral, as descrições da IA apresentam
-                        mais pormenores, mas nem todos são
-                        necessários para transmitir o significado
-                        principal da imagem.
+                        As descrições geradas por IA foram, em geral, mais detalhadas do que as do grupo, mas nem todos os pormenores são necessários. 
+                        Nos exemplos do cachorro e do passeio, os detalhes adicionais devem ser verificados quanto à sua exatidão e relevância.
                     </p>
                     
                     <p>
-                        Nas imagens do cachorro e do passeio,
-                        a IA acrescentou detalhes sobre os
-                        animais e o ambiente envolvente.
-                        Estes elementos podem enriquecer a
-                        descrição, desde que correspondam
-                        ao conteúdo visual e sejam relevantes
-                        para o contexto da página.
-                    </p>
-                    
-                    <p>
-                        Na fotografia do gato, identificou-se
-                        uma divergência: o grupo descreveu-o
-                        como tigrado, enquanto a IA o
-                        classificou como laranja. Esta diferença
-                        demonstra a necessidade de verificar
-                        a imagem original antes de aceitar
-                        uma descrição automática.
-                    </p>
-                    
-                    <p>
-                        Na ilustração de contacto, a IA
-                        sugeriu um texto alternativo vazio,
-                        enquanto o grupo descreveu um
-                        envelope com um símbolo de mensagem.
-                        A escolha adequada depende da função
-                        da imagem: se for apenas decorativa,
-                        um atributo alt vazio pode ser correto;
-                        se transmitir informação importante,
-                        deve existir uma descrição adequada.
-                    </p>
-                    
-                    <p>
-                        No caso do logótipo NortePet, a IA
-                        produziu uma descrição detalhada das
-                        cores, figuras e elementos gráficos.
-                        O grupo utilizou uma descrição mais
-                        curta, centrada na identificação da
-                        marca. Quando o logótipo funciona como
-                        ligação à página inicial, é especialmente
-                        importante que o seu texto alternativo
-                        permita compreender essa função.
-                    </p>
-                    
-                    <p>
-                        A experiência evidencia que a
-                        quantidade de detalhes não determina,
-                        por si só, a qualidade do texto
-                        alternativo. É necessário considerar
-                        simultaneamente a fidelidade visual,
-                        a concisão e a finalidade da imagem
-                        na página.
-                    </p>
-                    
-                    <p>
-                        Como foram analisadas apenas cinco
-                        imagens, os resultados não permitem
-                        generalizar o desempenho da IA.
-                        Ainda assim, reforçam a importância
-                        da revisão humana e da aplicação
-                        das orientações WCAG 2.2.
+                        A descrição do gato divergiu na cor do animal, evidenciando a necessidade de revisão visual. 
+                        Para a ilustração de contacto, o atributo alt vazio só é adequado se a imagem for decorativa. 
+                        No logótipo, uma descrição curta pode identificar melhor a marca e, quando necessário, a sua função como ligação.
                     </p>
             </section>
 
@@ -648,52 +545,15 @@
                 <h2>Conclusões</h2>
             
                 <p>
-                    A experiência realizada com cinco imagens
-                    do projeto NortePet demonstrou que a
-                    inteligência artificial pode apoiar a
-                    criação de textos alternativos, mas que
-                    os resultados necessitam de revisão humana.
-                    Nas três fotografias analisadas, a IA
-                    produziu descrições geralmente mais
-                    detalhadas do que as elaboradas pelo grupo.
-                    Embora estes pormenores possam acrescentar
-                    informação, nem sempre são necessários
-                    para compreender o conteúdo principal.
+                    A comparação das cinco imagens mostrou que a IA generativa pode apoiar a criação de textos alternativos,
+                    mas não substitui a revisão humana. As propostas automáticas exigem verificação.
                 </p>
             
                 <p>
-                    A comparação também revelou diferenças
-                    que exigem atenção. Na fotografia do gato,
-                    as descrições apresentaram informações
-                    divergentes. Na ilustração de contacto,
-                    a proposta de texto alternativo vazio
-                    mostrou que a função decorativa ou
-                    informativa da imagem é determinante
-                    para escolher a alternativa adequada.
-                </p>
-            
-                <p>
-                    No quinto exemplo, relativo ao logótipo
-                    NortePet, a IA descreveu vários elementos
-                    gráficos, cores e letras. Contudo,
-                    quando o logótipo identifica a marca
-                    ou funciona como ligação à página inicial,
-                    uma descrição mais curta pode transmitir
-                    a informação necessária com maior clareza.
-                </p>
-            
-                <p>
-                    Em resposta à questão orientadora,
-                    conclui-se que a IA é uma ferramenta
-                    de apoio útil, mas não substitui a
-                    avaliação humana da fidelidade,
-                    concisão e adequação ao contexto.
-                    A pequena dimensão da amostra não
-                    permite generalizar os resultados.
-                    A elaboração de textos alternativos
-                    deve continuar a respeitar o
-                    critério 1.1.1 das WCAG 2.2, considerando
-                    sempre a finalidade de cada imagem.
+                    A ilustração de contacto demonstrou que um texto alternativo vazio só é adequado quando a imagem é decorativa. 
+                    No logótipo, uma descrição breve que identifique a marca pode ser mais útil do que uma enumeração detalhada. 
+                    Fidelidade, concisão e contexto devem orientar a escolha, de acordo com o critério 1.1.1 das WCAG 2.2. 
+                    A pequena amostra não permite generalizar os resultados.
                 </p>
             </section>
 
