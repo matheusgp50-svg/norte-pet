@@ -32,14 +32,6 @@ Apresentar o serviço, explicar as opções de acompanhamento e permitir que pot
 - Guia de estilo: docs/guia-estilo.md
 - Relatório de validação: docs/relatorio-validacao-E3.md
 
-## Entregas
-| Entrega | Documentos |
-|---|---|
-| E1 | docs/checklist-E1.md, docs/contribuicao-E1.md |
-| E2 | docs/checklist.md, docs/contribuicao.md |
-| E3 | docs/checklist-E3.md, docs/contribuicao-E3.md |
-
-
 ## Framework CSS — Entrega 7
 
 Framework final: Bootstrap 5.3.9, carregado por CDN (apenas CSS).
