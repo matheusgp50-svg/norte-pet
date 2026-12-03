@@ -37,9 +37,16 @@ ISLA Gaia
 Preencher com os nomes e as tarefas
 efetivamente realizadas por cada elemento.
 
-| Elemento | Tarefas realizadas | Evidências |
-|---|---|---|
-| [Nome] | [Tarefas concretas] | [Commits ou ficheiros] |
+| Elemento | Tarefas realizadas |
+|---|---|
+| António Francisco Santos| Validadores HTML e CSS com 0 erros; Lighthouse de
+Acessibilidade e SEO com 90 ou mais em todas as
+páginas (móvel).|
+| Matheus Palmeira Dantas | README final (instruções, versões, contribuição
+individual de cada elemento) e guião da apresentação.|
+| Duarte Silva | 3 ou mais funcionalidades JavaScript conforme a secção
+2.1, sem erros na consola. + Artigo final publicado no sítio e em PDF, com declaração
+de utilização de IA.|
 
 Adicionar uma linha por cada elemento do grupo.
 
