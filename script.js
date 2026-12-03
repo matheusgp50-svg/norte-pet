@@ -230,3 +230,41 @@ document.addEventListener("DOMContentLoaded", () => {
     filtrarServicos("todos");
 
 });
+
+/* =====================================
+   E8 - Alternador de alto contraste
+   ===================================== */
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    const botao = document.getElementById(
+        "alternar-contraste"
+    );
+
+    if (!botao) return;
+
+    let ativo = false;
+
+    function atualizarContraste() {
+
+        document.body.classList.toggle(
+            "alto-contraste", ativo
+        );
+
+        botao.setAttribute(
+            "aria-pressed", String(ativo)
+        );
+
+        botao.textContent = ativo
+            ? "Desativar alto contraste"
+            : "Ativar alto contraste";
+    }
+
+    botao.addEventListener("click", () => {
+        ativo = !ativo;
+        atualizarContraste();
+    });
+
+    atualizarContraste();
+
+});
