@@ -4,7 +4,7 @@ Trabalho prático de Programação Web - Cliente (ISLA Gaia).
 
 ## Grupo
 - Matheus Palmeira Dantas
-- Duarte da Silva
+- Duarte Silva
 - António Francisco Santos
 
 ## Tema
